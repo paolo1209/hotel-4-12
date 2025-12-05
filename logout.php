@@ -1,0 +1,1 @@
+<?php require __DIR__.'/inc/auth.php'; logout(); header('Location: index.php'); 
